@@ -18,3 +18,7 @@ Este repo sirve como plantilla de aprendizaje para entender el flujo de trabajo 
 3. Haz commit: `git commit -m "descripción del cambio"`
 4. Sube la rama: `git push origin mi-mejora`
 5. Abre un Pull Request en GitHub
+
+## Licencia
+
+Este proyecto está bajo la licencia [MIT](LICENSE).
